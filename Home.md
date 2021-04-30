@@ -1,4 +1,4 @@
-Welcome to the nerves_environment_sensor wiki!
+Welcome to this wiki!
 
 ![hello-nerves-2](https://user-images.githubusercontent.com/7563926/113411295-6508b380-9383-11eb-81ef-942e0999d0cd.gif)
 
